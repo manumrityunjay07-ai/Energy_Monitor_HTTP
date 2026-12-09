@@ -4538,12 +4538,12 @@
   },
   {
     "collector_status": "healthy",
-    "last_successful_collection": "2026-12-09T17:31:10.263125+05:30",
-    "last_run": "2026-12-09T17:31:10.263125+05:30",
+    "last_successful_collection": "2026-12-09T17:46:09.633954+05:30",
+    "last_run": "2026-12-09T17:46:09.633954+05:30",
     "device_id": 153,
     "api_latency_ms": {
-      "hourly": 1057.0,
-      "daily": 1072.23
+      "hourly": 1048.32,
+      "daily": 1084.8
     },
     "missing_hours": [],
     "data_quality": {
@@ -4551,7 +4551,7 @@
       "completed_hours": 17,
       "expected_completed_hours": 17,
       "completeness": 1.0,
-      "api_latency_ms": 1057.0,
+      "api_latency_ms": 1048.32,
       "status": "complete",
       "data_status": "complete",
       "daily_hourly_consistency": {
