@@ -4538,20 +4538,20 @@
   },
   {
     "collector_status": "healthy",
-    "last_successful_collection": "2026-12-15T23:46:17.712147+05:30",
-    "last_run": "2026-12-15T23:46:17.712147+05:30",
+    "last_successful_collection": "2026-12-16T00:01:28.041271+05:30",
+    "last_run": "2026-12-16T00:01:28.041271+05:30",
     "device_id": 153,
     "api_latency_ms": {
-      "hourly": 1071.52,
-      "daily": 1028.63
+      "hourly": 1286.16,
+      "daily": 1178.09
     },
     "missing_hours": [],
     "data_quality": {
       "score": 100.0,
-      "completed_hours": 23,
-      "expected_completed_hours": 23,
+      "completed_hours": 0,
+      "expected_completed_hours": 0,
       "completeness": 1.0,
-      "api_latency_ms": 1071.52,
+      "api_latency_ms": 1286.16,
       "status": "complete",
       "data_status": "complete",
       "daily_hourly_consistency": {
@@ -4584,21 +4584,21 @@
           22,
           23
         ],
-        "daily_total_kwh": 1497.18,
+        "daily_total_kwh": 1441.0,
         "hourly_residual_not_allocated_kwh": null
       }
     },
     "confidence_coverage": {
-      "inside_interval": 3,
+      "inside_interval": 2,
       "evaluated": 4,
-      "rate": 0.75
+      "rate": 0.5
     },
     "model_evaluation": {
       "evaluated_days": 60,
-      "mae_kwh": 337.921309,
-      "rmse_kwh": 386.156888,
-      "mape_percent": 27.542157,
-      "bias_kwh": -331.707048
+      "mae_kwh": 334.091319,
+      "rmse_kwh": 383.339214,
+      "mape_percent": 27.138362,
+      "bias_kwh": -327.877058
     },
     "model_versions": [
       "device153-adaptive-v2"
