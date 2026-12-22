@@ -1,19 +1,19 @@
 {
   "collector_status": "healthy",
-  "last_successful_collection": "2026-12-22T23:48:00.290800+05:30",
-  "last_run": "2026-12-22T23:48:00.290800+05:30",
+  "last_successful_collection": "2026-12-23T00:00:53.165361+05:30",
+  "last_run": "2026-12-23T00:00:53.165361+05:30",
   "device_id": 153,
   "api_latency_ms": {
-    "hourly": 1189.55,
-    "daily": 1113.6
+    "hourly": 1246.7,
+    "daily": 1227.7
   },
   "missing_hours": [],
   "data_quality": {
     "score": 100.0,
-    "completed_hours": 23,
-    "expected_completed_hours": 23,
+    "completed_hours": 0,
+    "expected_completed_hours": 0,
     "completeness": 1.0,
-    "api_latency_ms": 1189.55,
+    "api_latency_ms": 1246.7,
     "status": "complete",
     "data_status": "complete",
     "daily_hourly_consistency": {
@@ -46,7 +46,7 @@
         22,
         23
       ],
-      "daily_total_kwh": 1473.18,
+      "daily_total_kwh": 1450.0,
       "hourly_residual_not_allocated_kwh": null
     }
   },
@@ -57,10 +57,10 @@
   },
   "model_evaluation": {
     "evaluated_days": 60,
-    "mae_kwh": 331.79591,
-    "rmse_kwh": 385.996325,
-    "mape_percent": 26.701053,
-    "bias_kwh": -325.581648
+    "mae_kwh": 332.538218,
+    "rmse_kwh": 386.620692,
+    "mape_percent": 26.699689,
+    "bias_kwh": -326.323957
   },
   "model_versions": [
     "device153-adaptive-v2"
@@ -74,8 +74,8 @@
     "reason": "insufficient history for rollback decision",
     "evaluated_cycles": 3
   },
-  "hourly_collection_at": "2026-12-22T23:48:00.290800+05:30",
-  "daily_total_collection_at": "2026-12-22T23:48:00.290800+05:30",
-  "dashboard_payload_generated_at": "2026-12-22T23:48:00.290800+05:30",
+  "hourly_collection_at": "2026-12-23T00:00:53.165361+05:30",
+  "daily_total_collection_at": "2026-12-23T00:00:53.165361+05:30",
+  "dashboard_payload_generated_at": "2026-12-23T00:00:53.165361+05:30",
   "dashboard_build": "2026-09-14-r5"
 }
