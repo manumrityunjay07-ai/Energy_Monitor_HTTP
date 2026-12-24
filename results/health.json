@@ -1,11 +1,11 @@
 {
   "collector_status": "healthy",
-  "last_successful_collection": "2026-12-24T11:30:50.906594+05:30",
-  "last_run": "2026-12-24T11:30:50.906594+05:30",
+  "last_successful_collection": "2026-12-24T11:45:53.159803+05:30",
+  "last_run": "2026-12-24T11:45:53.159803+05:30",
   "device_id": 153,
   "api_latency_ms": {
-    "hourly": 1183.32,
-    "daily": 1287.39
+    "hourly": 1098.63,
+    "daily": 1149.64
   },
   "missing_hours": [],
   "data_quality": {
@@ -13,7 +13,7 @@
     "completed_hours": 11,
     "expected_completed_hours": 11,
     "completeness": 1.0,
-    "api_latency_ms": 1183.32,
+    "api_latency_ms": 1098.63,
     "status": "complete",
     "data_status": "complete",
     "daily_hourly_consistency": {
@@ -74,8 +74,8 @@
     "reason": "insufficient history for rollback decision",
     "evaluated_cycles": 3
   },
-  "hourly_collection_at": "2026-12-24T11:30:50.906594+05:30",
-  "daily_total_collection_at": "2026-12-24T11:30:50.906594+05:30",
-  "dashboard_payload_generated_at": "2026-12-24T11:30:50.906594+05:30",
+  "hourly_collection_at": "2026-12-24T11:45:53.159803+05:30",
+  "daily_total_collection_at": "2026-12-24T11:45:53.159803+05:30",
+  "dashboard_payload_generated_at": "2026-12-24T11:45:53.159803+05:30",
   "dashboard_build": "2026-09-14-r5"
 }
