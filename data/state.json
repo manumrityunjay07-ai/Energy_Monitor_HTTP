@@ -170,7 +170,12 @@
       "0": 24.31,
       "1": 28.94,
       "2": 28.19,
-      "3": 21.06
+      "3": 21.06,
+      "4": 29.94,
+      "5": 44.37,
+      "6": 51.81,
+      "7": 73.69,
+      "8": 51.13
     }
   },
   "processed": {
@@ -765,7 +770,7 @@
       "hourly_profile_mode": "recent profile"
     },
     "2026-12-31": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-31",
       "status": "daily_total_only",
@@ -897,10 +902,10 @@
       "hourly_profile_mode": "recent profile",
       "previous_prediction_kwh": 1653.829838,
       "prediction_error_kwh": -475.139838,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-05": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-05",
       "actual_date": "2026-11-05",
@@ -942,10 +947,10 @@
       "actual_kwh": 1394.0,
       "previous_prediction_kwh": 1605.935484,
       "prediction_error_kwh": -211.935484,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-06": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-06",
       "actual_date": "2026-11-06",
@@ -987,10 +992,10 @@
       "actual_kwh": 1245.75,
       "previous_prediction_kwh": 1636.793757,
       "prediction_error_kwh": -391.043757,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-07": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-07",
       "actual_date": "2026-11-07",
@@ -1032,10 +1037,10 @@
       "actual_kwh": 832.56,
       "previous_prediction_kwh": 1656.351971,
       "prediction_error_kwh": -823.791971,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-08": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-08",
       "actual_date": "2026-11-08",
@@ -1077,10 +1082,10 @@
       "actual_kwh": 737.87,
       "previous_prediction_kwh": 1689.314555,
       "prediction_error_kwh": -951.444555,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-09": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-09",
       "actual_date": "2026-11-09",
@@ -1122,10 +1127,10 @@
       "actual_kwh": 787.81,
       "previous_prediction_kwh": 1857.958486,
       "prediction_error_kwh": -1070.148486,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-10": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-10",
       "actual_date": "2026-11-10",
@@ -1167,10 +1172,10 @@
       "actual_kwh": 1187.69,
       "previous_prediction_kwh": 2033.617137,
       "prediction_error_kwh": -845.927137,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-11": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-11",
       "actual_date": "2026-11-11",
@@ -1212,10 +1217,10 @@
       "actual_kwh": 1325.62,
       "previous_prediction_kwh": 2065.734941,
       "prediction_error_kwh": -740.114941,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-12": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-12",
       "actual_date": "2026-11-12",
@@ -1257,10 +1262,10 @@
       "actual_kwh": 1406.87,
       "previous_prediction_kwh": 1937.238548,
       "prediction_error_kwh": -530.368548,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-13": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-13",
       "actual_date": "2026-11-13",
@@ -1302,10 +1307,10 @@
       "actual_kwh": 1390.69,
       "previous_prediction_kwh": 1758.07331,
       "prediction_error_kwh": -367.38331,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-14": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-14",
       "actual_date": "2026-11-14",
@@ -1347,10 +1352,10 @@
       "actual_kwh": 1434.44,
       "previous_prediction_kwh": 1685.150926,
       "prediction_error_kwh": -250.710926,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-15": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-15",
       "actual_date": "2026-11-15",
@@ -1392,10 +1397,10 @@
       "actual_kwh": 1462.0,
       "previous_prediction_kwh": 1662.358173,
       "prediction_error_kwh": -200.358173,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-16": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-16",
       "actual_date": "2026-11-16",
@@ -1437,10 +1442,10 @@
       "actual_kwh": 1352.12,
       "previous_prediction_kwh": 1656.389276,
       "prediction_error_kwh": -304.269276,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-17": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-17",
       "actual_date": "2026-11-17",
@@ -1482,10 +1487,10 @@
       "actual_kwh": 1380.0,
       "previous_prediction_kwh": 1629.373013,
       "prediction_error_kwh": -249.373013,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-18": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-18",
       "actual_date": "2026-11-18",
@@ -1527,10 +1532,10 @@
       "actual_kwh": 1369.26,
       "previous_prediction_kwh": 1652.133972,
       "prediction_error_kwh": -282.873972,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-19": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-19",
       "actual_date": "2026-11-19",
@@ -1572,10 +1577,10 @@
       "actual_kwh": 1389.56,
       "previous_prediction_kwh": 1682.788509,
       "prediction_error_kwh": -293.228509,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-20": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-20",
       "actual_date": "2026-11-20",
@@ -1617,10 +1622,10 @@
       "actual_kwh": 1400.63,
       "previous_prediction_kwh": 1676.632137,
       "prediction_error_kwh": -276.002137,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-21": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-21",
       "actual_date": "2026-11-21",
@@ -1662,10 +1667,10 @@
       "actual_kwh": 1381.13,
       "previous_prediction_kwh": 1674.955532,
       "prediction_error_kwh": -293.825532,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-22": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-22",
       "actual_date": "2026-11-22",
@@ -1707,10 +1712,10 @@
       "actual_kwh": 1330.69,
       "previous_prediction_kwh": 1663.928037,
       "prediction_error_kwh": -333.238037,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-23": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-23",
       "actual_date": "2026-11-23",
@@ -1752,10 +1757,10 @@
       "actual_kwh": 1418.63,
       "previous_prediction_kwh": 1799.168684,
       "prediction_error_kwh": -380.538684,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-24": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-24",
       "actual_date": "2026-11-24",
@@ -1797,10 +1802,10 @@
       "actual_kwh": 1570.63,
       "previous_prediction_kwh": 1698.656676,
       "prediction_error_kwh": -128.026676,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-25": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-25",
       "actual_date": "2026-11-25",
@@ -1842,10 +1847,10 @@
       "actual_kwh": 1515.13,
       "previous_prediction_kwh": 1680.025149,
       "prediction_error_kwh": -164.895149,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-26": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-26",
       "actual_date": "2026-11-26",
@@ -1887,10 +1892,10 @@
       "actual_kwh": 1387.18,
       "previous_prediction_kwh": 1660.824552,
       "prediction_error_kwh": -273.644552,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-27": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-27",
       "actual_date": "2026-11-27",
@@ -1932,10 +1937,10 @@
       "actual_kwh": 1381.25,
       "previous_prediction_kwh": 1718.50335,
       "prediction_error_kwh": -337.25335,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-28": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-28",
       "actual_date": "2026-11-28",
@@ -1977,10 +1982,10 @@
       "actual_kwh": 1439.25,
       "previous_prediction_kwh": 1852.046312,
       "prediction_error_kwh": -412.796312,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-29": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-29",
       "actual_date": "2026-11-29",
@@ -2022,10 +2027,10 @@
       "actual_kwh": 1417.44,
       "previous_prediction_kwh": 1876.119655,
       "prediction_error_kwh": -458.679655,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-11-30": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-11-30",
       "actual_date": "2026-11-30",
@@ -2067,10 +2072,10 @@
       "actual_kwh": 1399.81,
       "previous_prediction_kwh": 1892.863536,
       "prediction_error_kwh": -493.053536,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-01": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-01",
       "actual_date": "2026-12-01",
@@ -2112,10 +2117,10 @@
       "actual_kwh": 1448.19,
       "previous_prediction_kwh": 1747.677702,
       "prediction_error_kwh": -299.487702,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-02": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-02",
       "actual_date": "2026-12-02",
@@ -2157,10 +2162,10 @@
       "actual_kwh": 1482.06,
       "previous_prediction_kwh": 1699.989973,
       "prediction_error_kwh": -217.929973,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-03": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-03",
       "actual_date": "2026-12-03",
@@ -2202,10 +2207,10 @@
       "actual_kwh": 1466.63,
       "previous_prediction_kwh": 1661.162842,
       "prediction_error_kwh": -194.532842,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-04": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-04",
       "actual_date": "2026-12-04",
@@ -2247,10 +2252,10 @@
       "actual_kwh": 1458.63,
       "previous_prediction_kwh": 1663.530499,
       "prediction_error_kwh": -204.900499,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-05": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-05",
       "actual_date": "2026-12-05",
@@ -2292,10 +2297,10 @@
       "actual_kwh": 1447.82,
       "previous_prediction_kwh": 1655.473515,
       "prediction_error_kwh": -207.653515,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-06": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-06",
       "actual_date": "2026-12-06",
@@ -2337,10 +2342,10 @@
       "actual_kwh": 1417.31,
       "previous_prediction_kwh": 1659.512256,
       "prediction_error_kwh": -242.202256,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-07": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-07",
       "actual_date": "2026-12-07",
@@ -2382,10 +2387,10 @@
       "actual_kwh": 1404.93,
       "previous_prediction_kwh": 1672.643299,
       "prediction_error_kwh": -267.713299,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-08": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-08",
       "actual_date": "2026-12-08",
@@ -2427,10 +2432,10 @@
       "actual_kwh": 1389.25,
       "previous_prediction_kwh": 1620.509275,
       "prediction_error_kwh": -231.259275,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-09": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-09",
       "actual_date": "2026-12-09",
@@ -2472,10 +2477,10 @@
       "actual_kwh": 1421.5,
       "previous_prediction_kwh": 1641.402454,
       "prediction_error_kwh": -219.902454,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-10": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-10",
       "actual_date": "2026-12-10",
@@ -2517,10 +2522,10 @@
       "actual_kwh": 1400.62,
       "previous_prediction_kwh": 1670.554085,
       "prediction_error_kwh": -269.934085,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-11": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-11",
       "actual_date": "2026-12-11",
@@ -2562,10 +2567,10 @@
       "actual_kwh": 1385.62,
       "previous_prediction_kwh": 1668.072627,
       "prediction_error_kwh": -282.452627,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-12": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-12",
       "actual_date": "2026-12-12",
@@ -2607,10 +2612,10 @@
       "actual_kwh": 1318.12,
       "previous_prediction_kwh": 1657.943228,
       "prediction_error_kwh": -339.823228,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-13": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-13",
       "actual_date": "2026-12-13",
@@ -2652,10 +2657,10 @@
       "actual_kwh": 1230.88,
       "previous_prediction_kwh": 1681.161654,
       "prediction_error_kwh": -450.281654,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-14": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-14",
       "actual_date": "2026-12-14",
@@ -2697,10 +2702,10 @@
       "actual_kwh": 1497.18,
       "previous_prediction_kwh": 1654.603883,
       "prediction_error_kwh": -157.423883,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-15": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-15",
       "actual_date": "2026-12-15",
@@ -2742,10 +2747,10 @@
       "actual_kwh": 1441.0,
       "previous_prediction_kwh": 1586.168647,
       "prediction_error_kwh": -145.168647,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-16": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-16",
       "actual_date": "2026-12-16",
@@ -2787,10 +2792,10 @@
       "actual_kwh": 1402.32,
       "previous_prediction_kwh": 1597.164144,
       "prediction_error_kwh": -194.844144,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-17": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-17",
       "actual_date": "2026-12-17",
@@ -2832,10 +2837,10 @@
       "actual_kwh": 1418.82,
       "previous_prediction_kwh": 1646.38773,
       "prediction_error_kwh": -227.56773,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-18": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-18",
       "actual_date": "2026-12-18",
@@ -2877,10 +2882,10 @@
       "actual_kwh": 1464.5,
       "previous_prediction_kwh": 1650.316079,
       "prediction_error_kwh": -185.816079,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-19": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-19",
       "actual_date": "2026-12-19",
@@ -2922,10 +2927,10 @@
       "actual_kwh": 1372.44,
       "previous_prediction_kwh": 1630.65516,
       "prediction_error_kwh": -258.21516,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-20": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-20",
       "actual_date": "2026-12-20",
@@ -2967,10 +2972,10 @@
       "actual_kwh": 1371.25,
       "previous_prediction_kwh": 1644.384253,
       "prediction_error_kwh": -273.134253,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-21": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-21",
       "actual_date": "2026-12-21",
@@ -3012,10 +3017,10 @@
       "actual_kwh": 1473.18,
       "previous_prediction_kwh": 1662.782861,
       "prediction_error_kwh": -189.602861,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-22": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-22",
       "actual_date": "2026-12-22",
@@ -3057,10 +3062,10 @@
       "actual_kwh": 1450.0,
       "previous_prediction_kwh": 1648.306375,
       "prediction_error_kwh": -198.306375,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-23": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-23",
       "actual_date": "2026-12-23",
@@ -3102,10 +3107,10 @@
       "actual_kwh": 1429.5,
       "previous_prediction_kwh": 1625.739884,
       "prediction_error_kwh": -196.239884,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-24": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-24",
       "actual_date": "2026-12-24",
@@ -3147,10 +3152,10 @@
       "actual_kwh": 1352.25,
       "previous_prediction_kwh": 1637.766925,
       "prediction_error_kwh": -285.516925,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-25": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-25",
       "actual_date": "2026-12-25",
@@ -3192,10 +3197,10 @@
       "actual_kwh": 1288.5,
       "previous_prediction_kwh": 1646.399824,
       "prediction_error_kwh": -357.899824,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-26": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-26",
       "actual_date": "2026-12-26",
@@ -3237,10 +3242,10 @@
       "actual_kwh": 1290.75,
       "previous_prediction_kwh": 1666.722261,
       "prediction_error_kwh": -375.972261,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-27": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-27",
       "actual_date": "2026-12-27",
@@ -3282,10 +3287,10 @@
       "actual_kwh": 1277.63,
       "previous_prediction_kwh": 1702.653399,
       "prediction_error_kwh": -425.023399,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-28": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-28",
       "actual_date": "2026-12-28",
@@ -3327,10 +3332,10 @@
       "actual_kwh": 1345.75,
       "previous_prediction_kwh": 1633.616899,
       "prediction_error_kwh": -287.866899,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-29": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-29",
       "actual_date": "2026-12-29",
@@ -3372,10 +3377,10 @@
       "actual_kwh": 1308.18,
       "previous_prediction_kwh": 1654.624857,
       "prediction_error_kwh": -346.444857,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     },
     "2026-12-30": {
-      "processed_at": "2027-01-01T04:37:58.131725+05:30",
+      "processed_at": "2027-01-01T09:18:12.046802+05:30",
       "device_id": 153,
       "date": "2026-12-30",
       "actual_date": "2026-12-30",
@@ -3417,10 +3422,10 @@
       "actual_kwh": 1267.62,
       "previous_prediction_kwh": 1653.652009,
       "prediction_error_kwh": -386.032009,
-      "evaluated_at": "2027-01-01T04:37:58.131725+05:30"
+      "evaluated_at": "2027-01-01T09:18:12.046802+05:30"
     }
   },
-  "last_run": "2027-01-01T04:37:58.131725+05:30",
+  "last_run": "2027-01-01T09:18:12.046802+05:30",
   "forecast_history": {
     "2026-09-12": {
       "generated_at": "2026-09-12T00:00:51.866287+05:30",
@@ -3485,7 +3490,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2027-01-01": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-31",
       "base_prediction_kwh": 1643.947384,
       "correction_kwh": 0.0,
@@ -3497,7 +3502,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-05": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-04",
       "base_prediction_kwh": 1605.935484,
       "correction_kwh": 0.0,
@@ -3509,7 +3514,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-06": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-05",
       "base_prediction_kwh": 1636.793757,
       "correction_kwh": 0.0,
@@ -3521,7 +3526,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-07": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-06",
       "base_prediction_kwh": 1656.351971,
       "correction_kwh": 0.0,
@@ -3533,7 +3538,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-08": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-07",
       "base_prediction_kwh": 1689.314555,
       "correction_kwh": 0.0,
@@ -3545,7 +3550,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-09": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-08",
       "base_prediction_kwh": 1857.958486,
       "correction_kwh": 0.0,
@@ -3557,7 +3562,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-10": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-09",
       "base_prediction_kwh": 2033.617137,
       "correction_kwh": 0.0,
@@ -3569,7 +3574,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-11": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-10",
       "base_prediction_kwh": 2065.734941,
       "correction_kwh": 0.0,
@@ -3581,7 +3586,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-12": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-11",
       "base_prediction_kwh": 1937.238548,
       "correction_kwh": 0.0,
@@ -3593,7 +3598,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-13": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-12",
       "base_prediction_kwh": 1758.07331,
       "correction_kwh": 0.0,
@@ -3605,7 +3610,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-14": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-13",
       "base_prediction_kwh": 1685.150926,
       "correction_kwh": 0.0,
@@ -3617,7 +3622,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-15": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-14",
       "base_prediction_kwh": 1662.358173,
       "correction_kwh": 0.0,
@@ -3629,7 +3634,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-16": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-15",
       "base_prediction_kwh": 1656.389276,
       "correction_kwh": 0.0,
@@ -3641,7 +3646,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-17": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-16",
       "base_prediction_kwh": 1629.373013,
       "correction_kwh": 0.0,
@@ -3653,7 +3658,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-18": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-17",
       "base_prediction_kwh": 1652.133972,
       "correction_kwh": 0.0,
@@ -3665,7 +3670,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-19": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-18",
       "base_prediction_kwh": 1682.788509,
       "correction_kwh": 0.0,
@@ -3677,7 +3682,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-20": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-19",
       "base_prediction_kwh": 1676.632137,
       "correction_kwh": 0.0,
@@ -3689,7 +3694,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-21": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-20",
       "base_prediction_kwh": 1674.955532,
       "correction_kwh": 0.0,
@@ -3701,7 +3706,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-22": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-21",
       "base_prediction_kwh": 1663.928037,
       "correction_kwh": 0.0,
@@ -3713,7 +3718,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-23": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-22",
       "base_prediction_kwh": 1799.168684,
       "correction_kwh": 0.0,
@@ -3725,7 +3730,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-24": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-23",
       "base_prediction_kwh": 1698.656676,
       "correction_kwh": 0.0,
@@ -3737,7 +3742,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-25": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-24",
       "base_prediction_kwh": 1680.025149,
       "correction_kwh": 0.0,
@@ -3749,7 +3754,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-26": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-25",
       "base_prediction_kwh": 1660.824552,
       "correction_kwh": 0.0,
@@ -3761,7 +3766,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-27": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-26",
       "base_prediction_kwh": 1718.50335,
       "correction_kwh": 0.0,
@@ -3773,7 +3778,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-28": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-27",
       "base_prediction_kwh": 1852.046312,
       "correction_kwh": 0.0,
@@ -3785,7 +3790,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-29": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-28",
       "base_prediction_kwh": 1876.119655,
       "correction_kwh": 0.0,
@@ -3797,7 +3802,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-11-30": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-29",
       "base_prediction_kwh": 1892.863536,
       "correction_kwh": 0.0,
@@ -3809,7 +3814,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-01": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-11-30",
       "base_prediction_kwh": 1747.677702,
       "correction_kwh": 0.0,
@@ -3821,7 +3826,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-02": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-01",
       "base_prediction_kwh": 1699.989973,
       "correction_kwh": 0.0,
@@ -3833,7 +3838,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-03": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-02",
       "base_prediction_kwh": 1661.162842,
       "correction_kwh": 0.0,
@@ -3845,7 +3850,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-04": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-03",
       "base_prediction_kwh": 1663.530499,
       "correction_kwh": 0.0,
@@ -3857,7 +3862,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-05": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-04",
       "base_prediction_kwh": 1655.473515,
       "correction_kwh": 0.0,
@@ -3869,7 +3874,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-06": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-05",
       "base_prediction_kwh": 1659.512256,
       "correction_kwh": 0.0,
@@ -3881,7 +3886,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-07": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-06",
       "base_prediction_kwh": 1672.643299,
       "correction_kwh": 0.0,
@@ -3893,7 +3898,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-08": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-07",
       "base_prediction_kwh": 1620.509275,
       "correction_kwh": 0.0,
@@ -3905,7 +3910,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-09": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-08",
       "base_prediction_kwh": 1641.402454,
       "correction_kwh": 0.0,
@@ -3917,7 +3922,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-10": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-09",
       "base_prediction_kwh": 1670.554085,
       "correction_kwh": 0.0,
@@ -3929,7 +3934,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-11": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-10",
       "base_prediction_kwh": 1668.072627,
       "correction_kwh": 0.0,
@@ -3941,7 +3946,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-12": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-11",
       "base_prediction_kwh": 1657.943228,
       "correction_kwh": 0.0,
@@ -3953,7 +3958,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-13": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-12",
       "base_prediction_kwh": 1681.161654,
       "correction_kwh": 0.0,
@@ -3965,7 +3970,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-14": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-13",
       "base_prediction_kwh": 1654.603883,
       "correction_kwh": 0.0,
@@ -3977,7 +3982,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-15": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-14",
       "base_prediction_kwh": 1586.168647,
       "correction_kwh": 0.0,
@@ -3989,7 +3994,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-16": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-15",
       "base_prediction_kwh": 1597.164144,
       "correction_kwh": 0.0,
@@ -4001,7 +4006,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-17": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-16",
       "base_prediction_kwh": 1646.38773,
       "correction_kwh": 0.0,
@@ -4013,7 +4018,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-18": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-17",
       "base_prediction_kwh": 1650.316079,
       "correction_kwh": 0.0,
@@ -4025,7 +4030,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-19": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-18",
       "base_prediction_kwh": 1630.65516,
       "correction_kwh": 0.0,
@@ -4037,7 +4042,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-20": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-19",
       "base_prediction_kwh": 1644.384253,
       "correction_kwh": 0.0,
@@ -4049,7 +4054,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-21": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-20",
       "base_prediction_kwh": 1662.782861,
       "correction_kwh": 0.0,
@@ -4061,7 +4066,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-22": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-21",
       "base_prediction_kwh": 1648.306375,
       "correction_kwh": 0.0,
@@ -4073,7 +4078,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-23": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-22",
       "base_prediction_kwh": 1625.739884,
       "correction_kwh": 0.0,
@@ -4085,7 +4090,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-24": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-23",
       "base_prediction_kwh": 1637.766925,
       "correction_kwh": 0.0,
@@ -4097,7 +4102,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-25": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-24",
       "base_prediction_kwh": 1646.399824,
       "correction_kwh": 0.0,
@@ -4109,7 +4114,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-26": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-25",
       "base_prediction_kwh": 1666.722261,
       "correction_kwh": 0.0,
@@ -4121,7 +4126,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-27": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-26",
       "base_prediction_kwh": 1702.653399,
       "correction_kwh": 0.0,
@@ -4133,7 +4138,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-28": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-27",
       "base_prediction_kwh": 1633.616899,
       "correction_kwh": 0.0,
@@ -4145,7 +4150,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-29": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-28",
       "base_prediction_kwh": 1654.624857,
       "correction_kwh": 0.0,
@@ -4157,7 +4162,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-30": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-29",
       "base_prediction_kwh": 1653.652009,
       "correction_kwh": 0.0,
@@ -4169,7 +4174,7 @@
       "learning_guard": "baseline held: fewer than 5 feedback samples"
     },
     "2026-12-31": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-30",
       "base_prediction_kwh": 1653.829838,
       "correction_kwh": 0.0,
@@ -4864,7 +4869,7 @@
       "learning_guard": "hourly correction capped at 25% of profile"
     },
     "2027-01-01": {
-      "generated_at": "2027-01-01T04:37:58.131725+05:30",
+      "generated_at": "2027-01-01T09:18:12.046802+05:30",
       "source_date": "2026-12-31",
       "base_prediction_kwh": [
         57.559767,
@@ -5004,20 +5009,20 @@
   "model_version": "device153-adaptive-v2",
   "health": {
     "collector_status": "healthy",
-    "last_successful_collection": "2027-01-01T04:37:58.131725+05:30",
-    "last_run": "2027-01-01T04:37:58.131725+05:30",
+    "last_successful_collection": "2027-01-01T09:18:12.046802+05:30",
+    "last_run": "2027-01-01T09:18:12.046802+05:30",
     "device_id": 153,
     "api_latency_ms": {
-      "hourly": 1051.5,
-      "daily": 1004.64
+      "hourly": 1184.15,
+      "daily": 1162.46
     },
     "missing_hours": [],
     "data_quality": {
       "score": 100.0,
-      "completed_hours": 4,
-      "expected_completed_hours": 4,
+      "completed_hours": 9,
+      "expected_completed_hours": 9,
       "completeness": 1.0,
-      "api_latency_ms": 1051.5,
+      "api_latency_ms": 1184.15,
       "status": "complete",
       "data_status": "complete",
       "daily_hourly_consistency": {
@@ -5078,9 +5083,9 @@
       "reason": "insufficient history for rollback decision",
       "evaluated_cycles": 3
     },
-    "hourly_collection_at": "2027-01-01T04:37:58.131725+05:30",
-    "daily_total_collection_at": "2027-01-01T04:37:58.131725+05:30",
-    "dashboard_payload_generated_at": "2027-01-01T04:37:58.131725+05:30",
+    "hourly_collection_at": "2027-01-01T09:18:12.046802+05:30",
+    "daily_total_collection_at": "2027-01-01T09:18:12.046802+05:30",
+    "dashboard_payload_generated_at": "2027-01-01T09:18:12.046802+05:30",
     "dashboard_build": "2026-09-14-r5"
   },
   "model_guard": {
@@ -5088,7 +5093,7 @@
     "reason": "insufficient history for rollback decision",
     "evaluated_cycles": 3
   },
-  "last_daily_total_collection": "2027-01-01T04:37:58.131725+05:30",
+  "last_daily_total_collection": "2027-01-01T09:18:12.046802+05:30",
   "daily_quality_history": {
     "2026-09-14": {
       "data_status": "daily_total_only",
@@ -5237,7 +5242,7 @@
         "daily_total_kwh": 1178.69,
         "hourly_residual_not_allocated_kwh": null
       },
-      "recorded_at": "2027-01-01T04:37:58.131725+05:30"
+      "recorded_at": "2027-01-01T09:18:12.046802+05:30"
     }
   },
   "daily_totals": {
